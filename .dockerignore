@@ -1,0 +1,57 @@
+# Python
+__pycache__
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Poetry
+poetry.lock
+
+# Tests
+.pytest_cache
+.coverage
+htmlcov/
+*.cover
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git
+.gitignore
+
+# Docker
+Dockerfile
+.dockerignore
+docker-compose.yml
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Documentation
+README.md
+CLAUDE.md
+FUTURE.md
+
+# Alembic
+alembic/versions/*.pyc
+
+# Misc
+*.log
+.mypy_cache
+.ruff_cache
